@@ -1,0 +1,8 @@
+{
+  "name": "ModeloCheck: ¿Qué modelo usarías?",
+  "description": "Taller interactivo de criterio técnico para la selección y justificación de modelos de aprendizaje automático en procesos químicos y de alimentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
